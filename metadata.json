@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Briefly",
+  "description": "An AI-powered news aggregator that delivers concise, 60-word summaries of the latest trending stories using Gemini 2.5 Flash and Google Search.",
+  "requestFramePermissions": []
+}
